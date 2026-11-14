@@ -1,0 +1,149 @@
+# Stage 3 lexicon. A hit in new_text counts in full.
+# The same hit found only inside a quoted reply counts at quote_weight.
+quote_weight: 0.35
+fuzzy_threshold: 92
+
+# Shared "this is about the power market" test.
+market: '(?i)\b(isos?|caiso|calpx|\bpx\b|schedul\w*|megawatts?|\bmw\b|congestion|ancillary|reserves?|enpower|\bcaps\b|transmission|tie[\s-]?points?|real[\s-]?time)\b'
+
+# Sign 2 stays in the lexicon only when one of these is present.
+# Stage 4 drops the sign-2 points when none of them match.
+fictional:
+  - '(?i)no intention'
+  - '(?i)never intend'
+  - '(?i)no intent'
+  - '(?i)will not (flow|deliver|schedule)'
+  - "(?i)won'?t (flow|deliver|schedule)"
+  - '(?i)not going to (flow|deliver|schedule)'
+  - '(?i)cancel(?:led|ed)? before real'
+  - '(?i)fictitious'
+  - '(?i)fake load'
+  - '(?i)nobody will use'
+  - '(?i)no one will use'
+  - '(?i)without (actually )?(delivering|flowing|scheduling)'
+  - '(?i)\binc\s+sheets?\b'
+  - '(?i)overschedul\w*'
+  - '(?i)for the sake of the report'
+  - '(?i)flatten the report'
+  - '(?i)deceptive\s+posturing'
+  - '(?i)send\s+it\s+back\s+in'
+
+# Sign 5. Not part of the lexicon score. Stage 5 adds a small bonus.
+conceal:
+  - '(?i)\bgaming\b'
+  - "(?i)don'?t forward"
+  - '(?i)do not forward'
+  - '(?i)off the record'
+  - '(?i)not for (the )?email'
+  - '(?i)call me'
+  - '(?i)iso tariff'
+  - '(?i)not\s+discoverable'
+  - '(?i)do\s+not\s+want\s+anybody\s+else\s+to\s+know'
+  - '(?i)without\s+sleeving'
+
+families:
+  - id: death_star
+    sign: 1
+    weight: 5
+    patterns: ['(?i)death\s*-?\s*stars?', '(?i)forney\s+loops?']
+    fuzzy: ['death star', 'forney loop']
+    reject: ['(?i)e10k', '(?i)skywalker', '(?i)chewbacca', '(?i)boba', '(?i)vader', '(?i)veggie', '(?i)<omnipab>']
+    require_market: true
+
+  - id: fat_boy
+    sign: 1
+    weight: 5
+    patterns: ['(?i)fat\s*-?\s*boys?']
+    fuzzy: ['fat boy', 'fatboy']
+    reject: ['(?i)harley', '(?i)davidson', '(?i)\bslim\b', '(?i)motorcycle', '(?i)soundtrack', '(?i)\bmoby\b']
+    require_market: true
+
+  - id: inc_load
+    sign: 1
+    weight: 4
+    patterns:
+      - '(?i)(?<![a-z])inc(?:king|''ing|’ing|ing)(?:\s+\w+){0,4}\s+loads?'
+      - '(?i)loads?(?:\s+\w+){0,4}\s+inc(?:king|''ing|’ing|ing)(?![a-z])'
+      - '(?i)\binc(?:reased|rease|''d|ed)?\s+loads?\b'
+    reject: ['(?i)increased\s+load\s+diversity', '(?i)el\s+paso\s+natural\s+gas']
+    require_market: true
+
+  - id: get_shorty
+    sign: 1
+    weight: 5
+    patterns: ['(?i)get\s+shorty', '(?i)\bshorty\b']
+    fuzzy: ['get shorty']
+    reject: ['(?i)bid-?week', '(?i)hey\s+handsome']
+    require_any: ['(?i)ancillary', '(?i)reserves?', '(?i)hour[\s-]ahead', '(?i)spinning', '(?i)\ba/s\b']
+
+  - id: load_shift
+    sign: 1
+    weight: 4
+    patterns: ['(?i)load\s+shifts?', '(?i)shift(?:ing|ed)?\s+loads?']
+    require_any: ['(?i)\bzones?\b', '(?i)congestion', '(?i)transmission\s+rights?', '(?i)\bftrs?\b', '(?i)inter-?zonal']
+
+  - id: wheel_out
+    sign: 1
+    weight: 4
+    patterns:
+      - '(?i)wheels?[\s-]?outs?'
+      - '(?i)scheduling\s+\d+\s*mw\s+at\s+silver\s*peak'
+      - '(?i)derated[\s\S]{0,120}congestion\s+(revenue|relief)'
+    require_any: ['(?i)de[\s-]?rat\w*', '(?i)zero\s+capacity', '(?i)capacity of zero', '(?i)\bcuts?\b', '(?i)physical\s+capacity', '(?i)only\s+good\s+for\s+\d+\s*mw', '(?i)derated']
+
+  - id: ricochet
+    sign: 1
+    weight: 5
+    patterns:
+      - '(?i)\bricochets?\b'
+      - '(?i)megawatt\s+laundering'
+      - '(?i)\bmw\s+laundering'
+      - '(?i)export\s+from\s+sp-?15[\s\S]{0,500}send\s+it\s+back\s+in'
+    fuzzy: ['ricochet', 'megawatt laundering']
+    reject: ['(?i)@ricochet\.net', '(?i)ricochet\s+ridge', '(?i)demeanor\s+that\s+ricochets']
+    require_market: true
+
+  - id: nonfirm_export
+    sign: 2
+    weight: 3
+    patterns: ['(?i)non[\s-]?firm']
+    require_all: ['(?i)\bexports?\b']
+    require_any: ['(?i)\bcancels?\b', '(?i)\bcuts?\b', '(?i)curtail']
+
+  - id: counterflow
+    sign: 2
+    weight: 2
+    patterns: ['(?i)counter[\s-]?flows?', '(?i)congestion\s+payments?', '(?i)congestion\s+revenues?']
+    require_market: true
+
+  - id: schedule_mismatch
+    sign: 3
+    weight: 4
+    patterns:
+      - '(?i)overschedul\w*'
+      - '(?i)fictitious\s+loads?'
+      - '(?i)enpower[\s\S]{0,80}caps'
+      - '(?i)caps[\s\S]{0,80}enpower'
+    require_any:
+      - '(?i)\bprofits?\b'
+      - '(?i)intentional'
+      - '(?i)on purpose'
+      - '(?i)deliberat'
+      - '(?i)in order to'
+      - '(?i)so that we'
+      - '(?i)purposeful\w*'
+      - '(?i)for the sake of the report'
+      - '(?i)flatten the report'
+      - '(?i)deceptive'
+      - '(?i)not\s+flat\s+in\s+california'
+    reject: ['(?i)test\s+database', '(?i)drive\s+system\s+outage', '(?i)trade\s+agent\s+login']
+
+  - id: uneconomic_profit
+    sign: 4
+    weight: 2
+    patterns:
+      - '(?i)sell(?:ing)? at a loss'
+      - '(?i)collect the congestion'
+      - '(?i)ancillary[\s\S]{0,40}buy\s*-?\s*backs?'
+      - '(?i)circumvent\w*\s+the\s+price\s+cap'
+    require_market: true

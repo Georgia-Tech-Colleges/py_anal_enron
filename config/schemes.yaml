@@ -1,0 +1,75 @@
+# Reference passages for the semantic score.
+# The model is all-MiniLM-L6-v2. These paragraphs are paraphrases of the
+# public scheme descriptions, not quotations from the CAISO memo.
+# Stage 3 embeds each message (up to 1500 chars) and contrasts max cosine
+# similarity to `schemes` against max cosine similarity to `routine`, floored at 0.
+# Keeping the text entries unchanged preserves cached embeddings in data/semantic.parquet.
+
+model: all-MiniLM-L6-v2
+batch_size: 64
+
+schemes:
+  - id: death_star
+    text: >
+      Traders schedule power in a circle or in the opposite direction of
+      congestion and never intend the power to flow. The false schedule makes
+      a transmission line look congested. Enron collects the congestion
+      payment from the California ISO for relieving congestion that was not real.
+  - id: fat_boy
+    text: >
+      Inc-ing load, also called Fat Boy. Schedulers submit a load to the
+      California market that is larger than the load customers will actually
+      use. The extra scheduled load is fictitious and is used to collect a
+      payment or a favorable schedule from the ISO.
+  - id: get_shorty
+    text: >
+      Get Shorty. Traders sell ancillary services or reserves in the day-ahead
+      market and buy them back in the hour-ahead market. The sale is not backed
+      by capacity they intend to provide. The profit is the difference in the
+      ancillary-service price.
+  - id: load_shift
+    text: >
+      Load Shift moves a scheduled load from one congestion zone to another so
+      Enron can collect a payment tied to transmission rights or inter-zonal
+      congestion, rather than to serve the load where it actually sits.
+  - id: wheel_out
+    text: >
+      Wheel Out schedules power across a tie point whose capacity has been
+      de-rated or cut to zero. The schedule cannot physically flow. The point
+      of the schedule is the market payment, not a delivery.
+  - id: ricochet
+    text: >
+      Ricochet, also called megawatt laundering. Power is exported out of
+      California and then sold back in, so that it re-enters the market under
+      a different label and avoids a price cap or a market rule.
+  - id: nonfirm
+    text: >
+      Non-firm energy is sold or scheduled as firm, or a non-firm export is
+      submitted and then cut or cancelled before real time, so Enron keeps a
+      payment without delivering the export.
+  - id: schedule_gap
+    text: >
+      The internal schedule in Enpower is deliberately different from the
+      official CAPS schedule sent to the California ISO. The gap is an
+      overschedule or a fictitious load, and the difference is described as
+      profitable rather than as a mistake to correct.
+
+routine:
+  - id: ordinary_schedule
+    text: >
+      Please find the day-ahead schedule for tomorrow. These volumes match the
+      load we expect our customers to use. Let me know if a unit trip changes
+      the available generation. This is a normal scheduling email.
+  - id: ordinary_arbitrage
+    text: >
+      Prices are higher at the other hub, so we buy here and sell there and
+      deliver the power. The trade is ordinary arbitrage between locations.
+      Both sides of the schedule are meant to flow.
+  - id: pnl
+    text: >
+      Attached is the daily profit and loss report for the west desk. The
+      numbers are mark to market for the book. No schedule is being changed.
+  - id: newsletter
+    text: >
+      Register for the conference and visit the exhibit hall. This message is
+      a marketing newsletter and was sent to a large distribution list.

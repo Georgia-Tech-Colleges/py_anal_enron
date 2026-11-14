@@ -1,0 +1,13 @@
+# Stage 5 weights. Tuned with active classifier (labels/labels.csv).
+# Do not fit weights on the Fatboy smoke email.
+
+lexicon: 0.50
+semantic: 0.30
+classifier: 0.20
+conceal: 0.05
+seed: 0.05
+peak: 0.05
+
+# Lexicon raw points are divided by this cap, and never exceed 1.
+lexicon_cap: 8
+top_threads: 50

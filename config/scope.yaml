@@ -1,0 +1,116 @@
+# Stage 1-2 settings. Edit this file; do not hard-code values in scripts.
+# Paths are relative to enron_pipeline/.
+
+dataset: ../enron_emails/dataset
+
+# Dates outside this range are flagged date_ok = false and skipped later.
+# The 1980 and 2044 timestamps in this dump fall here.
+plausible_start: 1997-01-01
+plausible_end: 2005-01-01
+
+# Indictment window. End is exclusive, so 2002-05-06 is kept.
+# Stored dates are UTC, so a late-evening Pacific timestamp can fall on the next UTC day.
+window_start: 1999-01-01
+window_end: 2002-05-07
+
+# Identical bodies shorter than this are not treated as duplicates.
+# Short replies ("thanks") collide too easily.
+dedup_min_chars: 80
+
+# A neighbor must exchange at least this many messages with one expansion seed.
+min_messages: 10
+
+# Sent-folder address must appear at least this often to be the mailbox owner.
+min_owner_count: 5
+
+# Neighbors matching any of these are not added (newsletters, blast lists).
+exclude_address_regex:
+  - "announce"
+  - "listserv"
+  - "newsletter"
+  - "no-?reply"
+  - "noreply"
+  - "@ftenergy"
+  - "@news\\."
+  - "sothebys"
+  - "cdnow"
+  - "@ricochet\\.net"
+  - "nytdirect@"
+  - "refertofriend@"
+  - "arsystem@mailman"
+  - "postmaster@"
+
+# Message that must survive into stage 2. Fails the run if it drops out.
+smoke_message_ids:
+  - id: "13427121.1075840728293.JavaMail.evans@thyme"
+    note: "Geir Solberg, New Fatboy Sheet, 2000-12-11. Real scheme-name hit."
+
+# enabled: mailbox mail passes the people filter.
+# expand: the owner's address is a graph seed. High-degree government-affairs
+# mailboxes stay enabled but do not pull in everyone they ever emailed.
+mailboxes:
+  - id: FORNEY-J
+    role: trading
+    expand: true
+    enabled: true
+    note: Real-time desk manager. Forney indictment.
+  - id: SOLBERG-G
+    role: trading
+    expand: true
+    enabled: true
+    note: Sent the Fatboy sheet email.
+  - id: SWERZBIN-M
+    role: trading
+    expand: true
+    enabled: true
+    note: Portland real-time desk.
+  - id: WILLIAMS-W3
+    role: trading
+    expand: true
+    enabled: true
+    note: Portland west desk. Mailbox is mostly Schedule Crawler noise.
+  - id: CRANDELL-S
+    role: trading
+    expand: true
+    enabled: true
+    note: Portland west desk. Surname in the mailbox is spelled Crandell; the address is crandall.
+  - id: SEMPERGER-C
+    role: trading
+    expand: true
+    enabled: true
+    note: Portland real-time desk.
+  - id: SALISBURY-H
+    role: trading
+    expand: true
+    enabled: true
+    note: Portland real-time desk.
+  - id: BADEER-R
+    role: trading
+    expand: true
+    enabled: true
+    note: Portland real-time desk.
+  - id: GUZMAN-M
+    role: trading
+    expand: true
+    enabled: true
+    note: Holds the Fatboy sheet email. No Sent folder; owner is inferred from recipients.
+  - id: SCHOLTES-D
+    role: scheduling
+    expand: true
+    enabled: true
+    note: Scheduling. Folders include belden, transmission, ferc.
+  - id: SANDERS-R
+    role: legal
+    expand: true
+    enabled: true
+    note: West-power counsel. Reviewed the strategies.
+  - id: STEFFES-J
+    role: regulatory
+    expand: false
+    enabled: true
+    note: Government affairs. Mailbox kept; not an expansion hub.
+  - id: DASOVICH-J
+    role: regulatory
+    expand: false
+    enabled: true
+    note: California government affairs, about 14k messages, mostly lobbying. Mailbox kept; not an expansion hub.

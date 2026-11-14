@@ -1,0 +1,16 @@
+# Stage 4. The first matching rule flags the email.
+# A flagged row stays in the table and is left out of the ranking.
+
+rules:
+  - id: pete_davis
+    sender: '(?i)pete\.davis@'
+  - id: newsletter_sender
+    sender: '(?i)(ftenergy|cdnow|sothebys|newsletter|launch-media|msnnewsletters|platinumevents|@news\.|nytdirect@|refertofriend@|arsystem@mailman|postmaster@)'
+  - id: outage_report
+    subject: '(?i)outage report'
+  - id: article
+    body: '(?i)(reprinted from|for immediate release|times staff writer|published .* in the san jose mercury news|reproduction forbidden without permission|by david s\. broder)'
+  - id: news_clip
+    subject: '(?i)(enron mentions|new york times|mercury news|los angeles times|wall street journal|associated press|\biep news\b|washington post|bloomberg|inside ferc|yahoo! finance story|^energy issues$)'
+  - id: cpuc_docket
+    subject: '(?i)(a\.?\s*00-11-038|a\.?\s*99-01-034|i\.?\s*01-04-002|alj\s+pulsifer|alj\s+deulloa|alj\s+walwyn)'

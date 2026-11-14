@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+duckdb>=1.1
+pyarrow>=15
+networkx>=3
+pyyaml>=6
+pytz>=2024.1
+pytest>=8
+rapidfuzz>=3
+scikit-learn>=1.4
+torch==2.15.0+cpu
+sentence-transformers>=3

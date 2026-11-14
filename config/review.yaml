@@ -1,0 +1,24 @@
+# Stage 6 human review. Edit the CSV files under labels/, not this script.
+
+reviewers:
+  - id: r1
+    file: labels/review_r1.csv
+  - id: r2
+    file: labels/review_r2.csv
+
+resolved_file: labels/review_resolved.csv
+
+checklist:
+  - scheme
+  - people
+  - time
+  - conduct
+
+# Y, y, 1, yes, true count as yes. N, n, 0, no, false count as no.
+export:
+  overwrite_filled: false
+
+selection:
+  final_count: 5
+  max_per_scheme: 2
+  min_senders: 3
