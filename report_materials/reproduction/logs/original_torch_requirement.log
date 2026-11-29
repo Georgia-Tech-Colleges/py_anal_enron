@@ -1,0 +1,6 @@
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cpu
+ERROR: Could not find a version that satisfies the requirement torch==2.15.0+cpu (from versions: 2.0.0, 2.0.1, 2.1.0, 2.1.1, 2.1.2, 2.2.0, 2.2.1, 2.2.2)
+
+[notice] A new release of pip is available: 25.3 -> 26.3
+[notice] To update, run: [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/.venv-py311/bin/python -m pip install --upgrade pip
+ERROR: No matching distribution found for torch==2.15.0+cpu

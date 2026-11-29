@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="701.171924pt" height="481.266492pt" viewBox="0 0 701.171924 481.266492" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 481.266492 
+L 701.171924 481.266492 
+L 701.171924 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="22.713556" transform="rotate(-0 7.2 22.713556)">src/  [tracked]</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="35.504419" transform="rotate(-0 7.2 35.504419)">  __init__.py</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="48.359032" transform="rotate(-0 7.2 48.359032)">  classify.py</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="61.085207" transform="rotate(-0 7.2 61.085207)">  common.py</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="73.940758" transform="rotate(-0 7.2 73.940758)">  lexicon.py</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="86.73162" transform="rotate(-0 7.2 86.73162)">  lookalike.py</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="99.457796" transform="rotate(-0 7.2 99.457796)">  owners.py</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="112.249596" transform="rotate(-0 7.2 112.249596)">  rank.py</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="125.104209" transform="rotate(-0 7.2 125.104209)">  review_util.py</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="137.830384" transform="rotate(-0 7.2 137.830384)">  s1_prepare.py</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="150.621247" transform="rotate(-0 7.2 150.621247)">  s2_scope.py</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="163.41211" transform="rotate(-0 7.2 163.41211)">  s3_score.py</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="176.26766" transform="rotate(-0 7.2 176.26766)">  s4_lookalike.py</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="188.994773" transform="rotate(-0 7.2 188.994773)">  s5_rank.py</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="201.785635" transform="rotate(-0 7.2 201.785635)">  s6_review.py</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="214.640248" transform="rotate(-0 7.2 214.640248)">  textutil.py</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="240.158224" transform="rotate(-0 7.2 240.158224)">tests/  [tracked]</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="253.012837" transform="rotate(-0 7.2 253.012837)">  test_lexicon.py</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="265.803699" transform="rotate(-0 7.2 265.803699)">  test_lookalike.py</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="278.529875" transform="rotate(-0 7.2 278.529875)">  test_owners.py</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="291.321675" transform="rotate(-0 7.2 291.321675)">  test_rank.py</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="304.112538" transform="rotate(-0 7.2 304.112538)">  test_review.py</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="7.2" y="316.96715" transform="rotate(-0 7.2 316.96715)">  test_textutil.py</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_24">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="22.713556" transform="rotate(-0 335.454383 22.713556)">Repository root  [tracked]</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="35.504419" transform="rotate(-0 335.454383 35.504419)">  .gitignore</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="48.359032" transform="rotate(-0 335.454383 48.359032)">  Makefile</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="61.086145" transform="rotate(-0 335.454383 61.086145)">  README.md</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="73.877008" transform="rotate(-0 335.454383 73.877008)">  WORKFLOW.md</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="86.66787" transform="rotate(-0 335.454383 86.66787)">  requirements.txt</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="112.249596" transform="rotate(-0 335.454383 112.249596)">config/  [tracked]</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="125.104209" transform="rotate(-0 335.454383 125.104209)">  lexicon.yaml</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="137.895071" transform="rotate(-0 335.454383 137.895071)">  lookalike.yaml</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="150.685934" transform="rotate(-0 335.454383 150.685934)">  review.yaml</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="163.476797" transform="rotate(-0 335.454383 163.476797)">  schemes.yaml</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="176.26766" transform="rotate(-0 335.454383 176.26766)">  scope.yaml</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="189.058523" transform="rotate(-0 335.454383 189.058523)">  weights.yaml</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="214.640248" transform="rotate(-0 335.454383 214.640248)">labels/  [tracked]</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="227.431111" transform="rotate(-0 335.454383 227.431111)">  labels.csv</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="240.158224" transform="rotate(-0 335.454383 240.158224)">  review_r1.csv</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="252.949087" transform="rotate(-0 335.454383 252.949087)">  review_r2.csv</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="265.803699" transform="rotate(-0 335.454383 265.803699)">  review_resolved.csv</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="278.594562" transform="rotate(-0 335.454383 278.594562)">  to_label.csv</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="291.321675" transform="rotate(-0 335.454383 291.321675)">  uncertain.csv</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="316.96715" transform="rotate(-0 335.454383 316.96715)">Default output/cache paths [ignored]</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="329.694263" transform="rotate(-0 335.454383 329.694263)">  data/</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="342.484188" transform="rotate(-0 335.454383 342.484188)">  reports/</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="355.275051" transform="rotate(-0 335.454383 355.275051)">  .venv-py311/</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="368.130602" transform="rotate(-0 335.454383 368.130602)">  reproduction/local/ (under materials)</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="393.712327" transform="rotate(-0 335.454383 393.712327)">report_materials/  [new support]</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="406.43944" transform="rotate(-0 335.454383 406.43944)">  __pycache__/</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="419.230303" transform="rotate(-0 335.454383 419.230303)">  code_snippets/</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="432.021165" transform="rotate(-0 335.454383 432.021165)">  figures/</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="444.812028" transform="rotate(-0 335.454383 444.812028)">  reproduction/</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="457.602891" transform="rotate(-0 335.454383 457.602891)">  scripts/</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="335.454383" y="470.457504" transform="rotate(-0 335.454383 470.457504)">  tables/</text>
+   </g>
+  </g>
+ </g>
+</svg>

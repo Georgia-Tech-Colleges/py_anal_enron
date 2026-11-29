@@ -1,0 +1,3 @@
+
+Started 2026-11-29T01:18:35.127492+00:00; command: .venv-py311/bin/python -u -m src.s4_lookalike
+stage 4 done: 3,991 look-alikes, 27 sign-2 scores zeroed, 85,589 still eligible

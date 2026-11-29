@@ -1,0 +1,4 @@
+
+Started 2026-11-29T01:18:57.537284+00:00; command: .venv-py311/bin/python -u -m src.s5_rank
+stage 5 done: 51,963 threads, wrote top 50
+  - `13427121.1075840728293.JavaMail.evans@thyme` is thread rank 5 of 51,963

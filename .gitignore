@@ -1,7 +1,10 @@
 .venv/
+.venv-py311/
 __pycache__/
 .pytest_cache/
+.DS_Store
 
 # Built by make — regenerate locally
 data/
 reports/
+report_materials/reproduction/local/

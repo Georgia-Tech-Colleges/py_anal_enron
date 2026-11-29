@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="6" failures="0" skipped="0" tests="6" time="24.014" timestamp="2026-11-28T18:23:05.958509-06:00" hostname="REDACTED_HOST"><testcase classname="" name="tests.test_lexicon" time="0.000"><error message="collection failure">import file mismatch:
+imported module 'test_lexicon' has this __file__ attribute:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/report_materials/reproduction/local/run/project/tests/test_lexicon.py
+which is not the same as the test file we want to collect:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/tests/test_lexicon.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules</error></testcase><testcase classname="" name="tests.test_lookalike" time="0.000"><error message="collection failure">import file mismatch:
+imported module 'test_lookalike' has this __file__ attribute:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/report_materials/reproduction/local/run/project/tests/test_lookalike.py
+which is not the same as the test file we want to collect:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/tests/test_lookalike.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules</error></testcase><testcase classname="" name="tests.test_owners" time="0.000"><error message="collection failure">import file mismatch:
+imported module 'test_owners' has this __file__ attribute:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/report_materials/reproduction/local/run/project/tests/test_owners.py
+which is not the same as the test file we want to collect:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/tests/test_owners.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules</error></testcase><testcase classname="" name="tests.test_rank" time="0.000"><error message="collection failure">import file mismatch:
+imported module 'test_rank' has this __file__ attribute:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/report_materials/reproduction/local/run/project/tests/test_rank.py
+which is not the same as the test file we want to collect:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/tests/test_rank.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules</error></testcase><testcase classname="" name="tests.test_review" time="0.000"><error message="collection failure">import file mismatch:
+imported module 'test_review' has this __file__ attribute:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/report_materials/reproduction/local/run/project/tests/test_review.py
+which is not the same as the test file we want to collect:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/tests/test_review.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules</error></testcase><testcase classname="" name="tests.test_textutil" time="0.000"><error message="collection failure">import file mismatch:
+imported module 'test_textutil' has this __file__ attribute:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/report_materials/reproduction/local/run/project/tests/test_textutil.py
+which is not the same as the test file we want to collect:
+  [USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/tests/test_textutil.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules</error></testcase></testsuite></testsuites>
