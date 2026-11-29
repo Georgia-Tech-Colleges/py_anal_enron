@@ -1,0 +1,14 @@
+{
+  "record_scope": "Working-tree snapshot when supporting validation last ran; not live Git status",
+  "status": "## snigdha-nov-28-work\n M .gitignore\n?? report_materials/\n",
+  "head": "65a9666da0a6ce9c1ade30234337b93ca7f19b40",
+  "master": "65a9666da0a6ce9c1ade30234337b93ca7f19b40",
+  "report_commits_since_source": 0,
+  "tracked_modifications": [
+    ".gitignore"
+  ],
+  "new_material_files": 176,
+  "new_material_bytes_excluding_this_summary": 4404868,
+  "original_source_config_labels_tests_unchanged": true,
+  "raw_data_database_model_environment_ignored": true
+}

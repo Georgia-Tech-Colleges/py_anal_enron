@@ -1,0 +1,17 @@
+plausible_start: 1997-01-01
+plausible_end: 2005-01-01
+
+# Indictment window. End is exclusive, so 2002-05-06 is kept.
+# Stored dates are UTC, so a late-evening Pacific timestamp can fall on the next UTC day.
+window_start: 1999-01-01
+window_end: 2002-05-07
+
+# Identical bodies shorter than this are not treated as duplicates.
+# Short replies ("thanks") collide too easily.
+dedup_min_chars: 80
+
+# A neighbor must exchange at least this many messages with one expansion seed.
+min_messages: 10
+
+# Sent-folder address must appear at least this often to be the mailbox owner.
+min_owner_count: 5

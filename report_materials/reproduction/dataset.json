@@ -1,0 +1,29 @@
+{
+  "source": "Georgia Tech INTA 6450 course Data Access page",
+  "course_url": "https://gatech.instructure.com/courses/542454/pages/data-access",
+  "download_url": "https://s3.amazonaws.com/inta.gatech/inta6450-emails.zip",
+  "archive": "inta6450-emails.zip",
+  "archive_bytes": 392280489,
+  "archive_sha256": "3f30e6d97b9d8dcee14d04044bb99d0818c3dafc0a645c30fe4b034999d4b611",
+  "archive_files": 251734,
+  "uncompressed_bytes": 831994171,
+  "dataset_directory": "../enron_emails/dataset",
+  "archive_structure": "dataset/<32-character filename>.json",
+  "json_files": 251734,
+  "unique_message_ids": 251734,
+  "files_extracted_this_invocation": 251734,
+  "json_fields": [
+    "bcc",
+    "cc",
+    "date",
+    "from",
+    "headers",
+    "messageId",
+    "priority",
+    "subject",
+    "text",
+    "to"
+  ],
+  "incompatible_files": [],
+  "procedure": "ZipFile reads original members into the configured directory; existing files are not overwritten. JSON contents are not modified."
+}

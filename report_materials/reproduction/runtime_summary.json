@@ -1,0 +1,81 @@
+{
+  "basis": "Calculated from existing saved logs and metadata; no pipeline, tests, downloads or renderers rerun",
+  "successful_stages": [
+    {
+      "stage": "S1",
+      "seconds": 256.73835017500005,
+      "minutes": 4.278972502916668,
+      "source": "reproduction/stages.json"
+    },
+    {
+      "stage": "S2",
+      "seconds": 1.2115107240001635,
+      "minutes": 0.020191845400002725,
+      "source": "reproduction/stages.json"
+    },
+    {
+      "stage": "S3",
+      "seconds": 2596.519030997,
+      "minutes": 43.27531718328333,
+      "source": "reproduction/stages.json"
+    },
+    {
+      "stage": "S4",
+      "seconds": 6.634861455000646,
+      "minutes": 0.11058102425001076,
+      "source": "reproduction/stages.json"
+    },
+    {
+      "stage": "S5",
+      "seconds": 1.9727942970002914,
+      "minutes": 0.032879904950004854,
+      "source": "reproduction/stages.json"
+    },
+    {
+      "stage": "S6",
+      "seconds": 2.2811383139996906,
+      "minutes": 0.03801897189999484,
+      "source": "reproduction/stages.json"
+    }
+  ],
+  "successful_total_seconds": 2865.3576859620007,
+  "successful_total_minutes": 47.75596143270001,
+  "stage3_percentage_of_successful_runtime": 90.61762319301012,
+  "successful_stage1_to_stage6_elapsed_seconds": 3032.577369,
+  "successful_stage1_to_stage6_elapsed_minutes": 50.54295615,
+  "successful_interval_start_utc": "2026-11-29T00:29:34.062677+00:00",
+  "successful_interval_finish_utc": "2026-11-29T01:20:06.640046+00:00",
+  "successful_interval_start_america_chicago": "2026-11-28T18:29:34.062677-06:00",
+  "successful_interval_finish_america_chicago": "2026-11-28T19:20:06.640046-06:00",
+  "first_failed_stage1_attempt_to_stage6_elapsed_seconds": 3215.912572,
+  "first_failed_stage1_attempt_to_stage6_elapsed_minutes": 53.59854286666667,
+  "elapsed_interval_scope": "Timestamp differences include gaps, inspection and adjustments between stage invocations; neither interval measures the full reproduction process",
+  "complete_reproduction_seconds": null,
+  "dataset_download": {
+    "performed_during_reproduction": false,
+    "historical_duration_seconds": null,
+    "note": "Pre-existing local course archive was used"
+  },
+  "dataset_extraction_seconds": null,
+  "environment_setup_seconds": null,
+  "model_file_fetch_progress_display": "00:04",
+  "model_fetch_timing_scope": "Whole-second progress-bar display for fetching 11 files only; complete download/model loading/checksum preparation duration was not recorded",
+  "complete_model_preparation_seconds": null,
+  "successful_unit_test_wrapper_seconds": 5.04096496000011,
+  "successful_pytest_xml_suite_seconds": 3.865,
+  "collect_only_display_seconds": 0.81,
+  "failed_pipeline_attempts": [
+    {
+      "stage": "s1",
+      "seconds": 3.3607461630003854,
+      "minutes": 0.05601243605000642,
+      "source": "report_materials/reproduction/logs/s1.log"
+    }
+  ],
+  "recorded_failed_pipeline_seconds": 3.3607461630003854,
+  "failed_test_collection_wrapper_seconds": 24.96707494500015,
+  "other_failed_attempt_seconds": null,
+  "figure_and_support_material_generation_seconds": null,
+  "stage6_scope": "Saved reviewer-sheet retention, checklist merging, agreement calculation, selection and report/database writing; excludes original human review and preceding supporting alignment checks",
+  "unavailable_timing_policy": "No estimates from filesystem timestamps, download throughput, progress percentages or conversation elapsed time"
+}

@@ -1,0 +1,14 @@
+checklist:
+  - scheme
+  - people
+  - time
+  - conduct
+
+# Y, y, 1, yes, true count as yes. N, n, 0, no, false count as no.
+export:
+  overwrite_filled: false
+
+selection:
+  final_count: 5
+  max_per_scheme: 2
+  min_senders: 3

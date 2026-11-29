@@ -1,0 +1,6 @@
+
+Started 2026-11-29T00:34:02.850431+00:00; command: .venv-py311/bin/python -u -m src.s2_scope
+  15 seed addresses, 13 used for expansion
+  213 neighbors
+  smoke 13427121.1075840728293.J… in scope (mailbox=GUZMAN-M, sender=geir.solberg@enron.com)
+stage 2 done: 240,617 in window, 89,580 in scope

@@ -1,0 +1,8 @@
+{
+  "matched_training_ids": 219,
+  "folds": 5,
+  "subject_groups_crossing_folds": 9,
+  "empty_authored_training_texts": 9,
+  "feature_leakage": "Original fit_classifier fits TF-IDF vocabulary/IDF before cross_val_predict",
+  "new_classifier_experiment": false
+}

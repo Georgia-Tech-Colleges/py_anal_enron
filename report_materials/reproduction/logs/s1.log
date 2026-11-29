@@ -1,0 +1,25 @@
+
+Started 2026-11-29T00:26:30.727474+00:00; command: .venv-py311/bin/python -u -m src.s1_prepare
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/report_materials/reproduction/local/run/project/src/s1_prepare.py", line 5, in <module>
+    import pyarrow as pa
+  File "[USER_HOME]/Documents/OMSCS/Fall2026/DAS/py_anal_enron/.venv-py311/lib/python3.11/site-packages/pyarrow/__init__.py", line 59, in <module>
+    from pyarrow.lib import (BuildInfo, CppBuildInfo, RuntimeInfo, set_timezone_db_path,
+  File "pyarrow/lib.pyx", line 42, in init pyarrow.lib
+ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
+
+Started 2026-11-29T00:29:34.062677+00:00; command: .venv-py311/bin/python -u -m src.s1_prepare
+  scanned 25,000
+  scanned 50,000
+  scanned 75,000
+  scanned 100,000
+  scanned 125,000
+  scanned 150,000
+  scanned 175,000
+  scanned 200,000
+  scanned 225,000
+  scanned 250,000
+keeping 242,552 of 251,734, writing
+stage 1 done: 242,552 emails, 277 impossible dates, 96,914 with a split-off quote

@@ -1,0 +1,219 @@
+[
+  {
+    "stage": "s1",
+    "command": ".venv-py311/bin/python -u -m src.s1_prepare",
+    "working_directory": "report_materials/reproduction/local/run/project",
+    "started_utc": "2026-11-29T00:26:30.727474+00:00",
+    "finished_utc": "2026-11-29T00:26:34.088334+00:00",
+    "seconds": 3.3607461630003854,
+    "exit_code": 1,
+    "log": "report_materials/reproduction/logs/s1.log"
+  },
+  {
+    "stage": "s1",
+    "command": ".venv-py311/bin/python -u -m src.s1_prepare",
+    "working_directory": "report_materials/reproduction/local/run/project",
+    "started_utc": "2026-11-29T00:29:34.062677+00:00",
+    "finished_utc": "2026-11-29T00:33:50.799623+00:00",
+    "seconds": 256.73835017500005,
+    "exit_code": 0,
+    "log": "report_materials/reproduction/logs/s1.log",
+    "statistics_after_stage": {
+      "files_read": 251734,
+      "bad_json": 0,
+      "id_dupes": 0,
+      "after_dedup": 242552,
+      "bad_date": 277,
+      "quoted_split": 96914
+    },
+    "table_counts": {
+      "emails": 242552
+    },
+    "duckdb_timezone": "America/Chicago"
+  },
+  {
+    "stage": "s2",
+    "command": ".venv-py311/bin/python -u -m src.s2_scope",
+    "working_directory": "report_materials/reproduction/local/run/project",
+    "started_utc": "2026-11-29T00:34:02.850431+00:00",
+    "finished_utc": "2026-11-29T00:34:04.062014+00:00",
+    "seconds": 1.2115107240001635,
+    "exit_code": 0,
+    "log": "report_materials/reproduction/logs/s2.log",
+    "statistics_after_stage": {
+      "files_read": 251734,
+      "bad_json": 0,
+      "id_dupes": 0,
+      "after_dedup": 242552,
+      "bad_date": 277,
+      "quoted_split": 96914,
+      "in_window": 240617,
+      "in_scope": 89580,
+      "neighbors": 213
+    },
+    "table_counts": {
+      "emails": 242552,
+      "people": 228,
+      "scope": 89580,
+      "seed_address": 15,
+      "seed_mailbox": 13
+    },
+    "duckdb_timezone": "America/Chicago"
+  },
+  {
+    "stage": "s3",
+    "command": ".venv-py311/bin/python -u -m src.s3_score",
+    "working_directory": "report_materials/reproduction/local/run/project",
+    "started_utc": "2026-11-29T00:34:33.871050+00:00",
+    "finished_utc": "2026-11-29T01:17:50.318996+00:00",
+    "seconds": 2596.519030997,
+    "exit_code": 0,
+    "log": "report_materials/reproduction/logs/s3.log",
+    "statistics_after_stage": {
+      "files_read": 251734,
+      "bad_json": 0,
+      "id_dupes": 0,
+      "after_dedup": 242552,
+      "bad_date": 277,
+      "quoted_split": 96914,
+      "in_window": 240617,
+      "in_scope": 89580,
+      "neighbors": 213,
+      "lexicon_hits": 70
+    },
+    "table_counts": {
+      "emails": 242552,
+      "people": 228,
+      "scope": 89580,
+      "scored": 89580,
+      "seed_address": 15,
+      "seed_mailbox": 13
+    },
+    "duckdb_timezone": "America/Chicago"
+  },
+  {
+    "stage": "s4",
+    "command": ".venv-py311/bin/python -u -m src.s4_lookalike",
+    "working_directory": "report_materials/reproduction/local/run/project",
+    "started_utc": "2026-11-29T01:18:35.127492+00:00",
+    "finished_utc": "2026-11-29T01:18:41.762403+00:00",
+    "seconds": 6.634861455000646,
+    "exit_code": 0,
+    "log": "report_materials/reproduction/logs/s4.log",
+    "statistics_after_stage": {
+      "files_read": 251734,
+      "bad_json": 0,
+      "id_dupes": 0,
+      "after_dedup": 242552,
+      "bad_date": 277,
+      "quoted_split": 96914,
+      "in_window": 240617,
+      "in_scope": 89580,
+      "neighbors": 213,
+      "lexicon_hits": 70,
+      "lookalikes": 3991,
+      "eligible": 85589,
+      "sign2_zeroed": 27
+    },
+    "table_counts": {
+      "emails": 242552,
+      "filtered": 89580,
+      "people": 228,
+      "scope": 89580,
+      "scored": 89580,
+      "seed_address": 15,
+      "seed_mailbox": 13
+    },
+    "duckdb_timezone": "America/Chicago"
+  },
+  {
+    "stage": "s5",
+    "command": ".venv-py311/bin/python -u -m src.s5_rank",
+    "working_directory": "report_materials/reproduction/local/run/project",
+    "started_utc": "2026-11-29T01:18:57.537284+00:00",
+    "finished_utc": "2026-11-29T01:18:59.510147+00:00",
+    "seconds": 1.9727942970002914,
+    "exit_code": 0,
+    "log": "report_materials/reproduction/logs/s5.log",
+    "statistics_after_stage": {
+      "files_read": 251734,
+      "bad_json": 0,
+      "id_dupes": 0,
+      "after_dedup": 242552,
+      "bad_date": 277,
+      "quoted_split": 96914,
+      "in_window": 240617,
+      "in_scope": 89580,
+      "neighbors": 213,
+      "lexicon_hits": 70,
+      "lookalikes": 3991,
+      "eligible": 85589,
+      "sign2_zeroed": 27,
+      "threads": 51963,
+      "top_threads": 50
+    },
+    "table_counts": {
+      "emails": 242552,
+      "filtered": 89580,
+      "people": 228,
+      "scope": 89580,
+      "scored": 89580,
+      "seed_address": 15,
+      "seed_mailbox": 13,
+      "top_threads": 50
+    },
+    "duckdb_timezone": "America/Chicago"
+  },
+  {
+    "stage": "s6",
+    "command": ".venv-py311/bin/python -u -m src.s6_review",
+    "working_directory": "report_materials/reproduction/local/run/project",
+    "started_utc": "2026-11-29T01:20:04.358809+00:00",
+    "finished_utc": "2026-11-29T01:20:06.640046+00:00",
+    "seconds": 2.2811383139996906,
+    "exit_code": 0,
+    "log": "report_materials/reproduction/logs/s6.log",
+    "review_replay": {
+      "matches": false,
+      "membership_matches": true,
+      "qualified_ranks_match": true,
+      "selection_replay_supported": true,
+      "interpretation": "Existing human decisions are replayed, not a new independent review."
+    },
+    "statistics_after_stage": {
+      "files_read": 251734,
+      "bad_json": 0,
+      "id_dupes": 0,
+      "after_dedup": 242552,
+      "bad_date": 277,
+      "quoted_split": 96914,
+      "in_window": 240617,
+      "in_scope": 89580,
+      "neighbors": 213,
+      "lexicon_hits": 70,
+      "lookalikes": 3991,
+      "eligible": 85589,
+      "sign2_zeroed": 27,
+      "threads": 51963,
+      "top_threads": 50,
+      "review_overlap": 50,
+      "review_qualified": 6,
+      "final_five": 5,
+      "kappa_scheme": 1.0,
+      "kappa_people": 1.0,
+      "kappa_conduct": 1.0
+    },
+    "table_counts": {
+      "emails": 242552,
+      "filtered": 89580,
+      "final_five": 5,
+      "people": 228,
+      "scope": 89580,
+      "scored": 89580,
+      "seed_address": 15,
+      "seed_mailbox": 13,
+      "top_threads": 50
+    },
+    "duckdb_timezone": "America/Chicago"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "scope": "Publication sanitization only; measured durations, results and original pipeline files unchanged",
+  "raw_backups": "Ignored reproduction/local/publish_audit/unsanitized directory",
+  "files": [
+    {
+      "file": "report_materials/reproduction/logs/environment_install.log",
+      "replacements": {
+        "personal_home_paths": 2
+      },
+      "original_sha256": "485be6d00351bde73d9e17bc03667720a4bbbb4b317c54092792584ae17db977",
+      "sanitized_sha256": "463ccb55776dae32d6a5e6d01f027b97af46991b148adc596338dfe0ba3af980"
+    },
+    {
+      "file": "report_materials/reproduction/logs/original_torch_requirement.log",
+      "replacements": {
+        "personal_home_paths": 1
+      },
+      "original_sha256": "f580f0e778feb1bfbc6ec29a631eb4df6caed397ba4d8ed72331bbeef5642542",
+      "sanitized_sha256": "ca177858273c76b94b68a7ac725e1d69555adf58100b563ff1d581e9b6751a56"
+    },
+    {
+      "file": "report_materials/reproduction/logs/s1.log",
+      "replacements": {
+        "personal_home_paths": 2
+      },
+      "original_sha256": "c621a63b7b57a1bde4102a5b6f19d04e065508c7d6eeb57f3bf5a323b65cea3f",
+      "sanitized_sha256": "197c0190667be30e1cf85011ad5bb5e513ce51e4c6be9de22bd4aa10295ccf8c"
+    },
+    {
+      "file": "report_materials/reproduction/logs/tests_initial_collection.log",
+      "replacements": {
+        "personal_home_paths": 12
+      },
+      "original_sha256": "5c4f6023339d31b99a3853b2313fe14c27276864d9f0b77ce0aaacd4fa63f5e2",
+      "sanitized_sha256": "6f295f33d5d21f999c9e49ec5526c55b6a24f79e25bb1fd83ea64ffb13f1ffb9"
+    },
+    {
+      "file": "report_materials/reproduction/test_results.xml",
+      "replacements": {
+        "machine_hostnames": 1
+      },
+      "original_sha256": "68e765043360fc58978ecdaba35ea0d3f19ec3b557c0ed9866c5784b22df76f3",
+      "sanitized_sha256": "2d3bb50f6c6b5d13f0773dcc7edbf7da2e9ab3f9f8162391b91f151fd0d4a3d7"
+    },
+    {
+      "file": "report_materials/reproduction/test_results_initial_collection.xml",
+      "replacements": {
+        "personal_home_paths": 12,
+        "machine_hostnames": 1
+      },
+      "original_sha256": "01aae51ae89ad742ce3bf8501459277f6ff3fbeb1a8564027ae091b3867afb83",
+      "sanitized_sha256": "265d7e48db15040d689f67691e979cb688cfd92d06df66fe2387f14d8cd33dcd"
+    }
+  ]
+}

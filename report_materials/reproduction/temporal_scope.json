@@ -1,0 +1,8 @@
+{
+  "session_timezone": "America/Chicago",
+  "configured_start_inclusive": "1999-01-01",
+  "configured_end_exclusive": "2002-05-07",
+  "actual_start_utc": "1999-01-01T06:00:00Z",
+  "actual_end_utc": "2002-05-07T05:00:00Z",
+  "note": "Original date-only TIMESTAMPTZ literals use session timezone; no UTC override was added."
+}

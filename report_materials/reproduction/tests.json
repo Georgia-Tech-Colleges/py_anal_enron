@@ -1,0 +1,10 @@
+{
+  "command": ".venv-py311/bin/python -m pytest -q tests --junitxml=report_materials/reproduction/test_results.xml",
+  "tests": 35,
+  "passed": 35,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 5.04096496000011,
+  "exit_code": 0
+}

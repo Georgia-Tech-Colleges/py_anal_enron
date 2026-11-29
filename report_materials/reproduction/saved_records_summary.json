@@ -1,0 +1,22 @@
+{
+  "completed_labels": 219,
+  "positive_labels": 20,
+  "negative_labels": 199,
+  "review_records_per_file": 50,
+  "review_files_byte_identical": true,
+  "qualified_saved_records": 6,
+  "saved_selection_ids": [
+    "5317362.1075840670530.JavaMail.evans@thyme",
+    "31464451.1075860568931.JavaMail.evans@thyme",
+    "25935701.1075839999816.JavaMail.evans@thyme",
+    "13427121.1075840728293.JavaMail.evans@thyme",
+    "11915816.1075859511552.JavaMail.evans@thyme"
+  ],
+  "saved_selection_senders": 4,
+  "saved_primary_schemes": 5,
+  "training_review_conflicts": 8,
+  "label_review_overlap": 25,
+  "distinct_labeled_or_reviewed_ids": 244,
+  "selection_notes": [],
+  "interpretation": "Saved judgments, not a new independent human review or measured workload."
+}

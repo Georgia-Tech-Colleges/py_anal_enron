@@ -1,0 +1,240 @@
+{
+  "source_and_label_hashes_unchanged": true,
+  "verbatim_excerpts": 13,
+  "score_components_verified": 50,
+  "network_participants_verified": true,
+  "review_alignment_exact": false,
+  "selection_replay_supported": true,
+  "unsupported_final_funnel_transition": false,
+  "figures": 7,
+  "images": [
+    {
+      "file": "report_materials/code_snippets/07_lookalike_rules.png",
+      "pixels": [
+        1348,
+        578
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/11_scope_parameters.png",
+      "pixels": [
+        1868,
+        714
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/12_ranking_weights.png",
+      "pixels": [
+        1388,
+        476
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/01_normalization_md5.png",
+      "pixels": [
+        1748,
+        476
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/04_network_weights_neighbors.png",
+      "pixels": [
+        1588,
+        986
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/09_final_selection.png",
+      "pixels": [
+        1728,
+        1224
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/08_composite_score.png",
+      "pixels": [
+        1709,
+        748
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/10_make_targets.png",
+      "pixels": [
+        824,
+        1054
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/03_scope_sql.png",
+      "pixels": [
+        1908,
+        884
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/02_email_fields.png",
+      "pixels": [
+        1928,
+        884
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/13_review_parameters.png",
+      "pixels": [
+        1408,
+        612
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/06_tfidf_logistic_cv.png",
+      "pixels": [
+        1728,
+        782
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/code_snippets/05_semantic_similarity.png",
+      "pixels": [
+        1468,
+        680
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/figures/figure06_saved_training_labels.png",
+      "pixels": [
+        2121,
+        871
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/figures/figure01_pipeline_architecture.png",
+      "pixels": [
+        2013,
+        1807
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/figures/figure03_communication_network.png",
+      "pixels": [
+        2601,
+        2124
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/figures/figure04_candidate_score_components.png",
+      "pixels": [
+        2340,
+        1501
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/figures/figure05_repository_architecture.png",
+      "pixels": [
+        2921,
+        2005
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/figures/figure07_execution_times.png",
+      "pixels": [
+        2058,
+        1069
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "report_materials/figures/figure02_pipeline_funnel.png",
+      "pixels": [
+        2361,
+        1549
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "large_local_artifacts_ignored": true,
+  "branch": "snigdha-nov-28-work",
+  "source_commit": "65a9666da0a6ce9c1ade30234337b93ca7f19b40",
+  "validated_head": "65a9666da0a6ce9c1ade30234337b93ca7f19b40",
+  "head_is_source_commit": true,
+  "master_unchanged": true,
+  "original_evidence_verified": 5,
+  "replayed_selection_matches_saved": true
+}
